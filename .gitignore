@@ -25,3 +25,10 @@ package.json
 package-lock.json
 tmp/
 .worktrees/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
